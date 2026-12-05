@@ -7,6 +7,130 @@
 ![changelog-image](https://github.com/SunriseCommunity/Solar-System/blob/main/.github/changelog_prev.png?raw=true)
 
 
+## 🏷️ [0.3.0](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.0) - 2026-12-05
+
+
+
+
+
+
+### 🚀 Solar System
+
+
+
+<details>
+<summary>📝 1 commit(s)</summary>
+
+
+#### ⚙️ Miscellaneous Tasks
+
+- update submodules [`1f938dc`](https://github.com/SunriseCommunity/Solar-System/commit/1f938dc8684a86343d2bb9f3fe12fa1b8293eab9)
+
+
+</details>
+
+
+
+
+### 🔭 Observatory
+
+
+#### 🔀 Pull Requests
+
+- Elysiajs 2 Rc Migration by @richardscull in [#18](https://github.com/SunriseCommunity/Observatory/pull/18)
+
+
+
+
+<details>
+<summary>📝 2 commit(s)</summary>
+
+
+##### 🚀 Features
+
+- migrate to elysia v2 rc 4 [`d091f50`](https://github.com/SunriseCommunity/Observatory/commit/d091f50c62135b5ae08ded39edd88319e4c4c4f6)
+
+
+##### 🐛 Bug Fixes
+
+- tests [`5f27912`](https://github.com/SunriseCommunity/Observatory/commit/5f2791284e13b1d5f5cb12dc57ab22cc45852b55)
+
+
+##### 💼 Other
+
+- Merge pull request #18 from SunriseCommunity/feat/elysiajs-2-rc-migration [`ac70512`](https://github.com/SunriseCommunity/Observatory/commit/ac70512b3c134742e77c74de380cebb90f629ab2)
+
+
+</details>
+
+
+### 🌅 Sunrise
+
+
+#### 🔀 Pull Requests
+
+- Moderation Tooling Improvement by @richardscull in [#146](https://github.com/SunriseCommunity/Sunrise/pull/146)
+
+
+
+
+<details>
+<summary>📝 3 commit(s)</summary>
+
+
+##### 🚀 Features
+
+- add admin replay access for hidden scores and restriction mod comments [`13fe6c4`](https://github.com/SunriseCommunity/Sunrise/commit/13fe6c464cd117989c33baf4e1e77d819ba0805a)
+
+
+##### 🐛 Bug Fixes
+
+- avoid rewriting the score table in the recalculation migration [`a4a0ee5`](https://github.com/SunriseCommunity/Sunrise/commit/a4a0ee5cc90050b7284c37e22b86a2832d7b4ac6)
+
+- stop Hangfire from locking the database after a crash [`31e054b`](https://github.com/SunriseCommunity/Sunrise/commit/31e054bde79c0cc70db542cfb38e23d3d327f797)
+
+
+##### 💼 Other
+
+- Merge pull request #146 from SunriseCommunity/feat/moderation-tooling-improvement [`cd151cb`](https://github.com/SunriseCommunity/Sunrise/commit/cd151cbb3ecc443ccdfc9f66224929e96706f7e9)
+
+
+</details>
+
+
+
+
+**Full Changelog**: [`v0.2.0...v0.3.0`](https://github.com/SunriseCommunity/Solar-System/compare/v0.2.0...v0.3.0)
+
+## 🏷️ [0.2.0](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.2.0) - 2026-11-04
+
+
+
+
+
+
+### 🚀 Solar System
+
+
+
+<details>
+<summary>📝 1 commit(s)</summary>
+
+
+#### ⚙️ Miscellaneous Tasks
+
+- update CHANGELOG.md and .version [`41cc45f`](https://github.com/SunriseCommunity/Solar-System/commit/41cc45f602bc56f6b22a72f306f4255791279ab3)
+
+
+</details>
+
+
+
+
+
+
+**Full Changelog**: [`v0.2.0-rc.11...v0.2.0`](https://github.com/SunriseCommunity/Solar-System/compare/v0.2.0-rc.11...v0.2.0)
+
 ## 🏷️ [0.2.0-rc.11](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.2.0-rc.11) - 2026-11-03
 
 
