@@ -7,7 +7,7 @@
 ![changelog-image](https://github.com/SunriseCommunity/Solar-System/blob/main/.github/changelog_prev.png?raw=true)
 
 
-## 🏷️ [0.3.0](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.0) - 2026-12-05
+## 🏷️ [0.3.1](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.1) - 2026-12-05
 
 
 
@@ -23,6 +23,69 @@
 
 
 #### ⚙️ Miscellaneous Tasks
+
+- update submodules [`70cf396`](https://github.com/SunriseCommunity/Solar-System/commit/70cf396de45a82ec1845527c6ed1c3a056290171)
+
+
+</details>
+
+
+
+
+### 🌇 Sunset
+
+
+#### 🔀 Pull Requests
+
+- Moderation Tooling Improvement by @richardscull in [#52](https://github.com/SunriseCommunity/Sunset/pull/52)
+
+
+
+
+<details>
+<summary>📝 2 commit(s)</summary>
+
+
+##### 🚀 Features
+
+- add restriction mod comment and admin replay download [`7ea0140`](https://github.com/SunriseCommunity/Sunset/commit/7ea0140343359ec3e50420f104a7aad6a4d9cf2e)
+
+
+##### 💼 Other
+
+- Merge pull request #52 from SunriseCommunity/feat/moderation-tooling-improvement [`29fa70a`](https://github.com/SunriseCommunity/Sunset/commit/29fa70aa220e13b067ffd2e4246a4e26fe659760)
+
+
+##### ⚙️ Miscellaneous Tasks
+
+- regenerate api types [`b7f09be`](https://github.com/SunriseCommunity/Sunset/commit/b7f09be3907a99b62650fd36ff1e20dd0f0f2688)
+
+
+</details>
+
+
+
+
+**Full Changelog**: [`v0.3.0...v0.3.1`](https://github.com/SunriseCommunity/Solar-System/compare/v0.3.0...v0.3.1)
+
+## 🏷️ [0.3.0](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.0) - 2026-12-05
+
+
+
+
+
+
+### 🚀 Solar System
+
+
+
+<details>
+<summary>📝 2 commit(s)</summary>
+
+
+#### ⚙️ Miscellaneous Tasks
+
+- update CHANGELOG.md and .version [`f957be5`](https://github.com/SunriseCommunity/Solar-System/commit/f957be55d5fab3defb647fde1595853886f6f508)
 
 - update submodules [`1f938dc`](https://github.com/SunriseCommunity/Solar-System/commit/1f938dc8684a86343d2bb9f3fe12fa1b8293eab9)
 
