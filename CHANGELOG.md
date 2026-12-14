@@ -7,7 +7,7 @@
 ![changelog-image](https://github.com/SunriseCommunity/Solar-System/blob/main/.github/changelog_prev.png?raw=true)
 
 
-## 🏷️ [0.3.1](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.1) - 2026-12-05
+## 🏷️ [0.3.2](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.2) - 2026-12-14
 
 
 
@@ -23,6 +23,64 @@
 
 
 #### ⚙️ Miscellaneous Tasks
+
+- update submodules [`a7d6d12`](https://github.com/SunriseCommunity/Solar-System/commit/a7d6d12f09b2671688f23d177a97686adc39fe3e)
+
+
+</details>
+
+
+
+
+### 🌅 Sunrise
+
+
+#### 🔀 Pull Requests
+
+- Add New Top Scores Admin by @richardscull in [#147](https://github.com/SunriseCommunity/Sunrise/pull/147)
+
+
+
+
+<details>
+<summary>📝 1 commit(s)</summary>
+
+
+##### 🚀 Features
+
+- add new top scores admin endpoint for pooling [`f3ac4a4`](https://github.com/SunriseCommunity/Sunrise/commit/f3ac4a44a27be3d99aa224bb451bf0a58b96c73e)
+
+
+##### 💼 Other
+
+- Merge pull request #147 from SunriseCommunity/feat/add-new-top-scores-admin [`f55bfdf`](https://github.com/SunriseCommunity/Sunrise/commit/f55bfdfc4a027693a1b6222f4f0c9792af8eba38)
+
+
+</details>
+
+
+
+
+**Full Changelog**: [`v0.3.1...v0.3.2`](https://github.com/SunriseCommunity/Solar-System/compare/v0.3.1...v0.3.2)
+
+## 🏷️ [0.3.1](https://github.com/SunriseCommunity/Solar-System/releases/tag/v0.3.1) - 2026-12-05
+
+
+
+
+
+
+### 🚀 Solar System
+
+
+
+<details>
+<summary>📝 2 commit(s)</summary>
+
+
+#### ⚙️ Miscellaneous Tasks
+
+- update CHANGELOG.md and .version [`0896906`](https://github.com/SunriseCommunity/Solar-System/commit/08969066ea7390009a56fea5fda5450a1e32b6ec)
 
 - update submodules [`70cf396`](https://github.com/SunriseCommunity/Solar-System/commit/70cf396de45a82ec1845527c6ed1c3a056290171)
 
